@@ -97,77 +97,17 @@
   border: 1px solid rgba(255, 255, 255, 0.34);
   border-radius: 26px;
   overflow: hidden;
-  background: linear-gradient(#bde5f0 0 47%, #9ec878 47% 100%);
+  background: #f6ead5;
   box-shadow: 0 34px 90px rgba(0, 0, 0, 0.28);
 }
 
-.sun {
-  position: absolute;
-  top: 46px;
-  right: 58px;
-  width: 78px;
-  height: 78px;
-  border-radius: 50%;
-  background: #ffd66e;
-  box-shadow: 0 0 42px rgba(255, 214, 110, 0.75);
-}
-
-.hill {
-  position: absolute;
-  right: -70px;
-  bottom: 86px;
-  width: 370px;
-  height: 190px;
-  border-radius: 50% 50% 0 0;
-}
-
-.hill-back {
-  right: 120px;
-  bottom: 104px;
-  background: #6fa46b;
-}
-
-.hill-front {
-  background: #557c4d;
-}
-
-.race-track {
-  position: absolute;
-  left: -20px;
-  right: -20px;
-  bottom: 62px;
-  height: 82px;
-  background: #d9a763;
-  border-top: 6px solid rgba(255, 255, 255, 0.6);
-  transform: rotate(-2deg);
-}
-
-.hare,
-.tortoise {
-  position: absolute;
-  display: grid;
-  place-items: center;
-  border-radius: 999px;
-  color: #20221c;
-  font: 700 0.82rem/1 Arial, Helvetica, sans-serif;
-  box-shadow: 0 18px 34px rgba(44, 42, 30, 0.25);
-}
-
-.hare {
-  right: 68px;
-  bottom: 158px;
-  width: 96px;
-  height: 52px;
-  background: #f1f0ea;
-}
-
-.tortoise {
-  left: 62px;
-  bottom: 82px;
-  width: 118px;
-  height: 62px;
-  background: #6f8d4d;
-  color: #fffdf7;
+.hero-scene img {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
 }
 
 .story-content {
@@ -271,6 +211,10 @@
   }
 
   .hero-scene {
+    min-height: 320px;
+  }
+
+  .hero-scene img {
     min-height: 320px;
   }
 

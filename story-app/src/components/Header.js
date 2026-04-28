@@ -16,13 +16,11 @@ function Header() {
           </p>
         </div>
 
-        <div className="hero-scene" aria-hidden="true">
-          <div className="sun" />
-          <div className="hill hill-back" />
-          <div className="hill hill-front" />
-          <div className="race-track" />
-          <div className="hare">Hare</div>
-          <div className="tortoise">Tortoise</div>
+        <div className="hero-scene">
+          <img
+            src="https://i0.wp.com/doodlewash.com/wp-content/uploads/2020/08/Day-5-Tortoise-And-The-Hare-Watercolor-Painting-Illustration.jpg?fit=1024%2C720&ssl=1"
+            alt="Watercolor illustration of the tortoise and the hare"
+          />
         </div>
       </div>
     </header>
