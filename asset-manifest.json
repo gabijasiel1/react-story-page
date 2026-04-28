@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-story-page/static/css/main.44df028e.css",
+    "main.js": "/react-story-page/static/js/main.00ce2667.js",
+    "index.html": "/react-story-page/index.html",
+    "main.44df028e.css.map": "/react-story-page/static/css/main.44df028e.css.map",
+    "main.00ce2667.js.map": "/react-story-page/static/js/main.00ce2667.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.44df028e.css",
+    "static/js/main.00ce2667.js"
+  ]
+}
