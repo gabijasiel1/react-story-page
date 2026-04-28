@@ -1,4 +1,9 @@
 body {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
+  background: #f8f4ea;
+}
+
+* {
+  box-sizing: border-box;
 }
